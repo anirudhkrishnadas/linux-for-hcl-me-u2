@@ -1,6 +1,6 @@
 # Building the card for an HCL ME U2
 
-Read the [disclaimer](../DISCLAIMER.md) first. These steps are for the HCL ME U2 only. Do not use them on another tablet: they can stop it from starting. Even on the same model they can go wrong, so use a tablet you can afford to lose.
+Read the [disclaimer](../DISCLAIMER.md) first. If you do not agree with it, or are not sure about a step, please stop here. These steps are for the HCL ME U2 only. Do not use them on another tablet: they can stop it from starting. Even on the same model they can go wrong, so use a tablet you can afford to lose.
 
 I put my own card together by hand, over many small steps. `boot/build.py` was checked against HCL's firmware and gives the start-up file my tablet uses. `tools/make_root.sh` has the same packages in one script, but **it has not been tested as one run**. If something is missing, please open an issue, but do not attach or link firmware files there.
 

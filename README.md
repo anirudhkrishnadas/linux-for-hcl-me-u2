@@ -53,10 +53,14 @@ The kernel is old and stays old. What made the project possible is that musl and
 
 There is no message address, WiFi password or account in this repository. Each tablet makes its own random ntfy address when you first open "Pair a phone" under Settings. Treat that address like a password: anyone who knows it can read your messages and make the tablet ring.
 
+## Legal
+
+- **Your tablet, your decision.** Use this only on a tablet you own. You do it at your own risk. It can cost you data, the warranty or the tablet itself, so back up first and read the [install guide](docs/INSTALL.md) to the end before you start.
+- **No warranty.** Everything here, the code and the guides, is free and comes as is. As far as the law allows, the authors are not liable for any damage. The [disclaimer](DISCLAIMER.md) has the details.
+- **Independent.** This is a private hobby project. It is not made, approved or supported by HCL or any other company or project named here. Names are used only to say what the project works with, and they belong to their owners.
+- **What it does to the tablet.** It starts from the SD card, a way the tablet itself offers. The scripts here do not root the old Android, write to its internal storage or get around a lock or copy protection.
+- **What is not in here.** There is no HCL firmware, kernel or driver, and no app, font, music or film. Your own start-up file and finished card do contain other people's software, so please do not share those. [THIRD-PARTY.md](THIRD-PARTY.md) explains why.
+
 ## Licence
 
-Our own code is under the [MIT licence](LICENSE). HCL's firmware, the kernel, the WiFi driver, the fonts and the Alpine packages belong to other people and are not included here. [THIRD-PARTY.md](THIRD-PARTY.md) explains what that means if you build a card, and [CREDITS.md](CREDITS.md) lists the people and projects this work builds on.
-
-The start-up file you build and your finished card contain their software, so please do not share those.
-
-This is a private hobby project. It is not made, approved or supported by HCL or any other company or project named here.
+Our own code and guides are under the [MIT licence](LICENSE), except where a file says otherwise. [CREDITS.md](CREDITS.md) lists the people and projects this work builds on.
