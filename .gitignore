@@ -1,0 +1,39 @@
+# private: never publish these
+*.img
+*.bin
+uImage*
+update.zip
+hcl-topic
+hcl*.json
+hcl.conf
+wpa_supplicant*
+*dmesg*
+*.log
+shots/
+.env
+*.pem
+*.key
+# other people's files
+*.ko
+*.apk
+*.ttf
+*.ttc
+*.mp3
+*.mp4
+# built files
+__pycache__/
+*.so
+interface/jail
+# start-up files and logs made while building
+my-start-file
+problem_*
+*.zip
+*.7z
+*.raw
+*.old
+*.xz
+*.gz
+*.ext3
+id_rsa*
+.env.*
+*.new

@@ -1,0 +1,36 @@
+# Parts of this file come from the Android Open Source Project (bootable/recovery, etc/init.rc),
+# Copyright (c) 2005-2008, The Android Open Source Project, Apache License 2.0, see LICENSES/Apache-2.0.txt
+# Changed for this project: services removed, own start-up service added, USB names changed.
+
+# Android's init reads this file; it is the first program of the start-up file. Three things are started:
+# ueventd (makes the files in /dev), adbd (access over USB) and boot.sh, which does the rest.
+
+on early-init
+    start ueventd
+
+on init
+    export PATH /bin:/sbin:/system/bin
+
+on boot
+    ifup lo
+    hostname hcl
+    write /sys/power/wake_lock hcl_linux
+    write /sys/class/android_usb/android0/enable 0
+    write /sys/class/android_usb/android0/idVendor 18D1
+    write /sys/class/android_usb/android0/idProduct D001
+    write /sys/class/android_usb/android0/functions adb
+    write /sys/class/android_usb/android0/iManufacturer Unofficial
+    write /sys/class/android_usb/android0/iProduct U2_Linux
+    write /sys/class/android_usb/android0/iSerial HCLU2
+    write /sys/class/android_usb/android0/enable 1
+    start adbd
+    start hclboot
+
+service ueventd /sbin/ueventd
+
+service adbd /sbin/adbd
+    disabled
+
+service hclboot /bin/busybox sh /boot.sh
+    disabled
+    oneshot
