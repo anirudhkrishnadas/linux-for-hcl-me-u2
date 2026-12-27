@@ -25,7 +25,7 @@ All of this was found on one tablet. Yours may differ.
 
 **Sound crackles with small blocks.** Writing 2048 samples at a time fixed it. The chip also has no mmap, so one program plays at a time.
 
-**`cat a b > c` writes only the first file.** This happens with a new BusyBox on the 2.6.34 kernel. It broke the list of internet certificates, which is why `updates.py` puts that list together in Python.
+**`cat a b > c` and `tar -cf` write broken files.** This happens with a new BusyBox on the 2.6.34 kernel. Its `sendfile` call always writes to the start of the file, so each part lands on top of the one before. There is no error message. A `tar` backup made on the tablet looks fine until you need it. Send the output through a pipe instead, `tar -c folder | cat > backup.tar`, and check it with `tar -t`. The same fault broke the list of internet certificates, which is why `updates.py` puts that list together in Python.
 
 **The packed kernel must not have an LZMA end marker.** Python's `lzma` adds one, so `build.py` uses 7-Zip.
 

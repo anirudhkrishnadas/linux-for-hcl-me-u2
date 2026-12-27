@@ -4,7 +4,7 @@ The HCL ME U2 is an Indian Android tablet from 2012. It was discontinued long ag
 
 ![Home screen](pictures/home.png)
 
-I tested it on one tablet, my own. The code here is a cleaned-up copy of what runs there: I removed some parts, tidied the rest and fixed small bugs. This copy passed tests with simulated hardware on a PC, but **it has not run on a tablet yet**. If you have the same model, you can try to build it. If you have a different tablet, the code will not run as it is, but the method may still help you: see [Adapting it to another tablet](docs/OTHER-TABLETS.md).
+I tested it on one tablet, my own. The code here is a cleaned-up copy of what runs there: I removed some parts, tidied the rest and fixed small bugs. On 27 December 2026 I ran this copy on my tablet for about an hour: the pages, music, a film, WiFi, messages, deep sleep and a restart worked. **Not tested:** `tools/make_root.sh` as one run, a system update with this copy, and HDMI. If you have the same model, you can try to build it. If you have a different tablet, the code will not run as it is, but the method may still help you: see [Adapting it to another tablet](docs/OTHER-TABLETS.md).
 
 > **At your own risk.** You can lose your data or make a tablet unusable. This is a hobby project with no warranty and no support promise. Please read the [disclaimer](DISCLAIMER.md) before you start.
 
